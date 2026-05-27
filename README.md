@@ -171,7 +171,7 @@ Las vistas utilizan **EJS** con estilos inline por componente. El diseño sigue 
 | Rutas y vistas de autenticación | ✅ Implementado |
 | Dashboard UI | ✅ Implementado |
 | Flujo de recuperación de contraseña | ✅ Implementado (vistas y rutas) |
-| Lógica de negocio en controladores | 🔄 En desarrollo |
-| Integración con MongoDB | 🔄 Pendiente |
-| Validación de formularios | 🔄 Pendiente |
-| Autenticación con sesiones/JWT | 🔄 Pendiente |
+| Lógica de negocio en controladores | ✅ Implementado |
+| Integración con MongoDB | ✅ Implementado |
+| Validación de formularios | ✅ Implementado |
+| Autenticación con sesiones/ID Empresariales | ✅ Implementado |
